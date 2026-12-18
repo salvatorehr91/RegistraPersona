@@ -26,6 +26,3 @@ appsettings.*.local.json
 # Sistema operativo
 .DS_Store
 Thumbs.db
-
-
-/obj/Debug/

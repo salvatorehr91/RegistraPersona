@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using RegistraPersona.Context;
 using RegistraPersona.Models;
-using RegistraPersona.Services;
 
 namespace RegistraPersona.Controllers;
 
@@ -17,7 +16,7 @@ public class AlumnosController : ControllerBase
         _conexion = conexion;
         _logger = logger;
     }
-    
+
     // GET all action
     [HttpGet]
     public ActionResult<List<DTOESTUDIANTE>> GetAll()

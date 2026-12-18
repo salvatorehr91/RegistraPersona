@@ -16,4 +16,11 @@ namespace RegistraPersona.Context
 
         public DbSet<DTOESTUDIANTE> DTOESTUDIANTE { get; set; } 
     }
+    public class ConexionDbContext : DbContext
+    {
+        public ConexionDbContext(DbContextOptions<ConexionDbContext> options) : base(options)
+        {
+        }
+        public DbSet<Citas> Citas { get; set; }
+    }
 }
