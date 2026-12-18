@@ -1,0 +1,31 @@
+# .NET / Visual Studio
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Resultados de pruebas y cobertura
+TestResults/
+*.trx
+coverage*.json
+coverage*.xml
+
+# Archivos de usuario / IDE
+*.DotSettings.user
+.idea/
+.vscode/
+
+# Secretos y configuración local (nunca versionar credenciales)
+appsettings.*.local.json
+*.pfx
+*.keystore
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+
+/obj/Debug/
